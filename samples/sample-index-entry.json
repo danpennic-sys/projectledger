@@ -1,0 +1,7 @@
+{
+  "filename": "sample-daily.json",
+  "payload_hash": "demo-hash-daily",
+  "type": "daily_report",
+  "size": 1800,
+  "project": "Demo Project"
+}
